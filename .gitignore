@@ -1,0 +1,13 @@
+target/
+.local/
+.env*
+**/application-local.*
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+*.log
+*.class
+.DS_Store
