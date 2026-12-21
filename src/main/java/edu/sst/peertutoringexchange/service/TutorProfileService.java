@@ -97,6 +97,6 @@ public class TutorProfileService {
                 profile.getName(),
                 profile.getEmail(),
                 profile.getBio(),
-                profile.getTags());
+                List.copyOf(profile.getTags()));
     }
 }

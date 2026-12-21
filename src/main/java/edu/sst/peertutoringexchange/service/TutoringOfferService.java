@@ -91,7 +91,7 @@ public class TutoringOfferService {
                 offer.getId(),
                 offer.getTitle(),
                 offer.getDescription(),
-                offer.getTags(),
+                List.copyOf(offer.getTags()),
                 offer.getOwner().getId());
     }
 }
